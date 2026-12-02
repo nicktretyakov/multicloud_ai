@@ -1,0 +1,4 @@
+   Compiling multicloud-ai-pipeline v0.2.0 (/mnt/samsung/RUST/multicloud-ai-pipeline)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 13.13s
+     Running `target/debug/multicloud-ai-pipeline`
+Error: Error { kind: Io, source: Some(Os { code: 111, kind: ConnectionRefused, message: "Connection refused" }) }
